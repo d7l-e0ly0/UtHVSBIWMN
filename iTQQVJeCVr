@@ -1,0 +1,35 @@
+import random
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(numbers)
+print(numbers)
+
+dice_roll = random.randint(1, 6)
+print("The dice rolled a", dice_roll)
+
+fruits = ["apple", "banana", "orange", "grapes", "watermelon"]
+random_fruit = random.choice(fruits)
+print("Random fruit of the day:", random_fruit)
+
+random_number = random.uniform(1, 10)
+print("Random number between 1 and 10:", random_number)
+
+if random.random() < 0.5:
+    print("Heads")
+else:
+    print("Tails")
+
+song_lyrics = ["Hello", "from", "the", "other", "side"]
+random_lyrics = random.sample(song_lyrics, 3)
+print("Random song lyrics:", random_lyrics)
+
+numbers_sequence = random.sample(range(1, 100), 10)
+print("Random sequence of numbers:", numbers_sequence)
+
+random_word = ''.join(random.choices('abcdefghijklmnopqrstuvwxyz', k=5))
+print("Random word:", random_word)
+
+matrix = [[random.randint(1, 10) for _ in range(3)] for _ in range(3)]
+print("Random 3x3 matrix:")
+for row in matrix:
+    print(row)
